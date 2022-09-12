@@ -4,5 +4,5 @@ csv 다운완료
 
 
 
-<img width="960" alt="과제1" src="https://user-images.githubusercontent.com/112923407/189616778-8a628d6a-d9a4-44aa-a0e4-03cf4158388e.png">
+![image](https://user-images.githubusercontent.com/112923407/189617167-eba060f5-47a6-49fb-b3a7-f6eea93a112e.png)
 조인완료!
