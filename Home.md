@@ -5,4 +5,4 @@ Welcome to the LYT wiki!
 현재는 부산에서 살고있고 초중고 모두 진주에서 다녔고 대학교만 부산에서 다니고 있습니다
 저의 취미는 농구이고 좋아하는 음식은 감자튀김입니다.
 감사합니다~~
-![KakaoTalk_20220830_140149308_01](https://user-images.githubusercontent.com/112923407/188551590-1f940392-afc2-44ca-bfdb-432c1ceafe73.jpg)
+
